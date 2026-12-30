@@ -1,0 +1,9 @@
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+*.user
+*.suo
+*.pdb
+.vs/
+.DS_Store
+Thumbs.db

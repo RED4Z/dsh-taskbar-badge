@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Taskbar badge alerts",
+    "description": "Shows a numbered badge on the Windows taskbar icon for DeepSeek Harness: green for completed unread tasks, orange for sessions waiting for your approval, answer, or plan review. Orange takes priority when both exist; badges clear when you open or mark the session read or resolve the pending request."
+  }
+}
